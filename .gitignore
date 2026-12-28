@@ -1,0 +1,14 @@
+node_modules/
+.env*
+!.env.example
+artifacts/
+cache/
+coverage/
+dist/
+.vercel/
+work/
+outputs/
+evidence/
+*.log
+frontend/public/token.json
+

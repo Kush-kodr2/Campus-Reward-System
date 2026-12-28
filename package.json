@@ -1,0 +1,27 @@
+{
+  "name": "campus-reward-system",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "dev": "vite frontend",
+    "build": "vite build frontend",
+    "predev": "hardhat compile && node scripts/prepare.js",
+    "prebuild": "hardhat compile && node scripts/prepare.js"
+  },
+  "dependencies": {
+    "ethers": "6.13.5",
+    "@openzeppelin/contracts": "5.2.0"
+  },
+  "devDependencies": {
+    "hardhat": "2.26.3",
+    "@nomicfoundation/hardhat-ethers": "3.0.8",
+    "chai": "4.5.0",
+    "dotenv": "16.6.1",
+    "vite": "^6.3.5",
+    "solc": "0.8.20"
+  }
+}
